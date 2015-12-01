@@ -10,7 +10,7 @@
 - discussion about validity of approaches
 - discarding previous assumptions / approached
 
-***Conclusion***: Evolving the system entirely on site may take too long, be too unpredictable and has no way of recovery through human interaction -> stage-wise evolution.
+**Conclusion**: Evolving the system entirely on site may take too long, be too unpredictable and has no way of recovery through human interaction -> stage-wise evolution.
 Simulating a simplified environment to evolve primal features and habits of the robots (drill techniques, morphology, etc.).
 Incrementally increase complexity of simulation.
 Eventually test on earth to model as closely to its later real application.
