@@ -24,9 +24,11 @@ Evolving of morphology that can move and drill to sub surface oceans. Simulating
 * Where should the sensors be placed
 * move on different surfaces, vertically inside cracks
 * gradually improve the simulation environment to close the reality gap 
+
 ### Second stage:
 * Build the evolved robot design and test it
 * Input from the real robot can influence the next simulation
+
 ### Third stage:
 * The completly working robot is send to an exoplanet
 * Robot should adjust for the difference between earth and the exoplanet
