@@ -3,7 +3,7 @@
 - setup of organization tools
 - first brainstorm of scope of the project
 
-** Conclusion**: Very complex and broad task, innumerable sub-problems. Objective needs to be specified. Many engineering tasks are interesting and challenging but should be neglected / assumed solved to keep focus on evolving robots.
+**Conclusion**: Very complex and broad task, innumerable sub-problems. Objective needs to be specified. Many engineering tasks are interesting and challenging but should be neglected / assumed solved to keep focus on evolving robots.
 
 ### Week 2: 11/19 - 11/26
 - outline of procedure
