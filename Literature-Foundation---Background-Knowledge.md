@@ -2,7 +2,7 @@ To gain more knowledge about the problem, some research was conducted to gather 
 
 # Facts about celestial bodies 
 
-## Ice on Europa 
+** Ice on Europa **
 
 Scientists' consensus is that a layer of liquid water exists beneath Europa's surface, and that heat from tidal flexing allows the subsurface ocean to remain liquid. Europa's surface temperature averages about 110 K (−160 °C; −260 °F) at the equator and only 50 K (−220 °C; −370 °F) at the poles, keeping Europa's icy crust as hard as granite.
 
@@ -42,3 +42,17 @@ More information about the Europa Mission can be found in this [source](https://
 
 
 # Information about co-evolving robots
+
+In the course of the ShanghAI lectures two presentations about evolving robots were given by Verena Hafner. 
+
+Regarding the evolution of robots there are main aspects to consider. The first one is the **approach to evolve** the robot. It has to be decided if there is a given robot and the control (neural network) is evolved or if the embodied approach is taken which includes to co-evolve the morphology and control of the robot. 
+
+The second point is the evolutionary process. It has to be defined on which basis the selection is realized. 
+The process starts with a Genotype which could interact with the environment. This is the development phase. The resulting Phenotypes compete with each other while interacting with the environment and a new population is generated. This is the reproduction phase and the process starts with the genotypes again. 
+
+Therewith the questions arising with the evolutionary process are: 
+* Is there development and if yes, does this development take place with or without interaction with the environment? 
+* How is the selection been done? What is the measure in the competition of the robots? 
+* Is the reproduction done via mutation or crossover? 
+
+These information can be found in Verena Hafner's lectures during the ShanghAI lectures in 2015. 
