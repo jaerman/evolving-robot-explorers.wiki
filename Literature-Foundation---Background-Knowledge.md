@@ -23,6 +23,25 @@ The thickness of the ice layer on Europa is still under discussion and the condi
 
 
 
-# Facts from NASA
+# Missions and Mission Plans
+
+## cryobot (Europa)
+Another proposal put forward in 2001 calls for a large nuclear-powered "melt probe" (cryobot) that would melt through the ice until it reached an ocean below.[85][111] Once it reached the water, it would deploy an autonomous underwater vehicle (hydrobot) that would gather information and send it back to Earth.[112] Both the cryobot and the hydrobot would have to undergo some form of extreme sterilization to prevent detection of Earth organisms instead of native life and to prevent contamination of the subsurface ocean.[113] This proposed mission has not yet reached a serious planning stage.[114]
+Source
+
+## Laplace-P (Europa Lander)
+
+[PDF Source](http://www.iki.rssi.ru/conf/2009elw/abstract_book_elw.pdf)
+
+
+Europa Mission
+NASA plans a mission to Europa in the 2020's:
+An ice penetrating radar will determine the thickness of the moon's icy shell and search for subsurface lakes similar to those beneath Antarctica's ice sheet. The mission will also carry a magnetometer to measure the strength and direction of the moon's magnetic field, which will allow scientists to determine the depth and salinity of its ocean.
+http://www.jpl.nasa.gov/missions/europa-mission/
+
+Feel free to add missions from which we could 'steal' some ideas! :)
+
+Here ist another article about the Europa Mission in the 2020's which goes in a little more detail:
+https://www.nasa.gov/press-release/nasa-s-europa-mission-begins-with-selection-of-science-instruments
 
 # Information about co-evolving robots
