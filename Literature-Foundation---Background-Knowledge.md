@@ -1,0 +1,1 @@
+Information we gathered about the current projects 
