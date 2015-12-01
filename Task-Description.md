@@ -12,11 +12,20 @@ Finding ET life is a vague task. To tackle this problem we need to divide it in 
 - Europa distance = 390mio km = 16 light minutes -> no direct remote control / no human mission
 --> autonomous robots
 - if anything we know something about the surface but little to nothing about things beneath it -> we need adapting robots which evolve to specific needs
+- We consider start, transport and landing on a planet or moon as problems which are already solved by astronautics. 
 
 **Mission** 
 The mission can be subdivided into several parts. 
 
-We consider start, transport and landing on a planet or moon as problems which are already solved by astronautics. 
+To accomplish the mission given by the goal and the assumptions above we need robots which can adapt to the environment on the exoplanet. Since we don't fully know the environment it's nearly impossible to design a robot which can do the task. So we suggest co-evolving a robot in three stages:
+
+### First stage - Simulation:
+Maybe split in multiple parts
+### Second stage:
+Test Robot on earth
+### Third stage:
+co-evolving to adapt to the difference between earth and Europa
+
 
 Our main goal is to build a **mobile vehicle** which is **autonomous** and **evolving**. It should be able to search for ET by verifying the **existence of water** on the exoplanet or moon. 
 
