@@ -5,7 +5,7 @@ To discover **extra-terrestrial life** on a celestial body in the solar system.
 ### Assumptions
 
 Finding ET life is a vague task. To tackle this problem we need to divide it in sub-problems and find the ground rules and restrictions in order to accomplish them.
-- Life -> Water on celestial body
+- We reduce the problem of finding ET life to the problem of finding water and checking for life inside the water
 - Europa high probability of containing water
 - Water not on surface -> assumed to be beneath thick crust of ice
 - Thickness estimates to be 100m < T < 30km
@@ -17,17 +17,21 @@ Finding ET life is a vague task. To tackle this problem we need to divide it in 
 **Mission** 
 The mission can be subdivided into several parts. 
 
-To accomplish the mission given by the goal and the assumptions above we need robots which can adapt to the environment on the exoplanet. Since we don't fully know the environment it's nearly impossible to design a robot which can do the task. So we suggest co-evolving a robot in three stages:
+To accomplish the mission of finding water in differenten environments we need robots which can adapt to the environment on the exoplanet. Since little is known about the environment of the relevant exoplanets it's considered impossible to design a robot which can do the task. So we suggest co-evolving robots in three stages. The robot is autonomous.
 
 ### First stage - Simulation:
-Maybe split in multiple parts
+Evolving of morphology that can move and drill to sub surface oceans. Simulating earth-like environments instead of exoplanets or moons, refinement should be in stage 3. But maybe account for diffent gravities
+* Where should the sensors be placed
+* move on different surfaces, vertically inside cracks
+* gradually improve the simulation environment to close the reality gap 
 ### Second stage:
-Test Robot on earth
+* Build the evolved robot design and test it
+* Input from the real robot can influence the next simulation
 ### Third stage:
-co-evolving to adapt to the difference between earth and Europa
+* The completly working robot is send to an exoplanet
+* Robot should adjust for the difference between earth and the exoplanet
+* mainly evolve the controller in this stage
 
-
-Our main goal is to build a **mobile vehicle** which is **autonomous** and **evolving**. It should be able to search for ET by verifying the **existence of water** on the exoplanet or moon. 
 
 The **problem** we have to consider is how to reach the water. It might be under a crust of ice which could be thick up to several hunderts of kilometers. 
 
