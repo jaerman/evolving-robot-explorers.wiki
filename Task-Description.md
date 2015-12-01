@@ -1,4 +1,17 @@
-**Goal** of the mission: To discover ET on an exoplanet or moon in the solar system 
+##Goal of the mission
+
+To discover **extra-terrestrial life** on a celestial body in the solar system.
+
+### Assumptions
+
+Finding ET life is a vague task. To tackle this problem we need to divide it in sub-problems and find the ground rules and restrictions in order to accomplish them.
+- Life -> Water on celestial body
+- Europa high probability of containing water
+- Water not on surface -> assumed to be beneath thick crust of ice
+- Thickness estimates to be 100m < T < 30km
+- Europa distance = 390mio km = 16 light minutes -> no direct remote control / no human mission
+--> autonomous robots
+- if anything we know something about the surface but little to nothing about things beneath it -> we need adapting robots which evolve to specific needs
 
 **Mission** 
 The mission can be subdivided into several parts. 
