@@ -30,18 +30,15 @@ Another proposal put forward in 2001 calls for a large nuclear-powered "melt pro
 Source
 
 ## Laplace-P (Europa Lander)
+There took a workshop place about a Europa Lander which should land in Europa. The [PDF Source](http://www.iki.rssi.ru/conf/2009elw/abstract_book_elw.pdf) includes several papers about the conditions in Europa and possible approaches to build a mission. 
 
-[PDF Source](http://www.iki.rssi.ru/conf/2009elw/abstract_book_elw.pdf)
 
-
-Europa Mission
+## Mission Plans (Europa)
 NASA plans a mission to Europa in the 2020's:
-An ice penetrating radar will determine the thickness of the moon's icy shell and search for subsurface lakes similar to those beneath Antarctica's ice sheet. The mission will also carry a magnetometer to measure the strength and direction of the moon's magnetic field, which will allow scientists to determine the depth and salinity of its ocean.
-http://www.jpl.nasa.gov/missions/europa-mission/
+> An ice penetrating radar will determine the thickness of the moon's icy shell and search for subsurface lakes similar to those beneath Antarctica's ice sheet. The mission will also carry a magnetometer to measure the strength and direction of the moon's magnetic field, which will allow scientists to determine the depth and salinity of its ocean.
+[Source](http://www.jpl.nasa.gov/missions/europa-mission/)
 
-Feel free to add missions from which we could 'steal' some ideas! :)
+More information about the Europa Mission can be found in this [source](https://www.nasa.gov/press-release/nasa-s-europa-mission-begins-with-selection-of-science-instruments)
 
-Here ist another article about the Europa Mission in the 2020's which goes in a little more detail:
-https://www.nasa.gov/press-release/nasa-s-europa-mission-begins-with-selection-of-science-instruments
 
 # Information about co-evolving robots
