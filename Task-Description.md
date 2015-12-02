@@ -6,15 +6,13 @@ To discover **extra-terrestrial life** on a celestial body in the solar system.
 
 Finding ET life is a vague task. To tackle this problem we need to divide it in sub-problems and find the ground rules and restrictions in order to accomplish them.
 - We reduce the problem of finding ET life to the problem of finding water and checking for life inside the water
-- Europa has a high probability of containing water and is relativly close to the earth. So we focus on finding water on Europa first
-- On Europa (and other celestial bodies) the Water is not on the surface -> assumed to be beneath thick crust of ice
-- Thickness estimates to be 100m < T < 30km
-- Europa distance = 390mio km = 16 light minutes -> no direct remote control / no human mission
---> autonomous robots
-- if anything we know something about the surface but little to nothing about things beneath it -> we need adapting robots which evolve to specific needs
-- We consider start, transport and landing on a planet or moon as problems which are already solved by astronautics. 
+- We consider start, transport and landing on a celestial body as problems which are already solved by astronautics. 
+- Very little is known about the celestial bodies assumed to have water. This makes pre planning near impossible. So robots which explore those celestial bodies need to adapt on sight.
+- Jupiter moon, Europa has a high probability of containing water and is relativly close to the earth. So we focus on finding water on Europa first.
+- On Europa (and other celestial bodies) the Water is not on the surface. The water is assumed to be beneath athick crust of ice. The Thickness estimates range from 100m to 30km
+- Due to the distance from earth to Europa(390.000.000 km) we assume that sending humans or having a remote control of robots is not feasible.
 
-**Mission** 
+### Proposed Solution
 The **problem** we have to consider is how to reach the water. It might be under a crust of ice which could be thick up to several hunderts of kilometers. We have to decide how much morphology and behaviour will be predefined and how much can be changed by the robot. Therefore we decided to **simplify the problem** first and simulate it using Webots. Starting with a few building blocks, the robot should evolve on a landscape with ice. The cost function could be to get as deep as possible and to check whether there is water (as a reward).
 
 
