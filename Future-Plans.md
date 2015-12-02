@@ -1,19 +1,24 @@
-What we gonna do in the next few weeks.
+# What we gonna do in the next few weeks.
 
-Task description: Benjamin
+_ignore this part_:Task description: Benjamin
 Current Progress: Jan 
 Discarded Ideas: Tanja 
 Future Plans: Robert 
 
 
-* Next steps: 
-1. Define tasks which should be learned by evolving and which abilities are predefined 
-Pros/Cons for tending towards evolution/pre-setup:
-- pro-evolution: realize moving and drilling in one morphology in contrary to the "usual" approach to separately define tasks (which are both separately well solved)
-- pro-presetup: guideline to known good practice, less exploration in probably weniger sinnvollem "evolutionsraum" (verschwendet weniger Zeit mit Evolutionsstufen, die sowieso nix bringen)
+**Next steps:**
 
+1. Define tasks and decide which abilities should be learned by evolving and which to predefine.
+ 
+   -_pro evolution_: Evolving from scratch might produce simple and yet effective/fit designs capabale of handling the tasks in these harsh environments and give us solutions we couldn't have thought of.
 
-2. Simulation in Webots of tasks which should be evolved (based on an example)
+   -_pro pre-defining_: Evolving from scratch could take some time and many failed attempts. Since we know some of the problems to solve we could get a headstart by pre-defining some traits, maybe skip some generations(especially the less usefull ones) and still be flexible enough to adapt to unforseeable situations.
+
+   -_something in the middle_(not discussed yet):Another approach is to predefine the tools needed for the mission and  evolve the robot/s (too similar to predefining?).
+
+2. Simulation in Webots:  
+After further familiarisation with the tool we should start with a very basic simulation and then change it incrementally to make the task harder and as close as possible to the real challenge.
+We have to simulate the environment and start with a basic breakable surface to simulate the drilling. As for the robot/s we have yet to decide on which approach to chose and look into how we can simulate it.
 
 3. ... 
 
