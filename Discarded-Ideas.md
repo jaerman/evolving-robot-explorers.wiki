@@ -1,15 +1,25 @@
 This page contains all ideas which were brought up, but discarded. 
 
 ### Asteroid 
-Plan: An asteroid could be steered into a dwarf planet, i.e. Europa, to crack through the ice crust. 
+Plan: An asteroid could be steered into a dwarf planet, i.e. Europa, to crack through the ice crust
 
 Downside: This approach would destroy possible ET life
 
 ### Nuclear explosions
-Plan: To 
-Get trough icecrust via controlled nuclear explosions
-Downside: could destroy life 
+Plan: To get through the ice crust controlled nuclear explosions could be used
 
-### Build a robot which is as thick as the ice crust
-Downside: The ice crust could be 30km thick... 
+Downside: Contamination and it would destroy any life
+
+### Robot chain
+Plan: To build a robot which is as long as the ice crust is thick 
+
+Downside: The ice crust could be quite thick, so this might not be possible at all 
+
+### Project MATRYOSHKA
+Plan: To build an robot which learns to adapt to the underwater environment. This robot is equipped with heated spinning drills on both sides of the robot. Furthermore, the system should consist of four parts: a satellite, a landing module, a diver and a driller. The diver would be packed into the driller and released as soon the ocean is found. Probes which were gathered from the diver would be brought back by inserting the diver back again into the driller and let it go back to the surface again. For communications, it was planned to use sound waves. 
+
+Downside: The drillers which are already on the market will probably not work for such a thick ice crust and the focus on evolvement had to be clarified, but several aspects were reused for the plans described in the other sections
+
+
+
 
