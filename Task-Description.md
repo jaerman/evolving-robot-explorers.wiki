@@ -13,13 +13,9 @@ Finding ET life is a vague task. To tackle this problem we need to divide it in 
 - Due to the distance from earth to Europa(390.000.000 km) we assume that sending humans or having a remote control of robots is not feasible.
 
 ### Proposed Solution
-To reach water under kilometers of ice we need to somehow get trough it. Since standart methods for drilling in ice are not possible on europa we need to come up with a different solution. For example the deepest hole drilled on earth is 12,26 Kilometer deep. So drilling 30km is unprecedented. We don't know better methods that would work (see https://github.com/jaerman/evolving-robot-explorers/wiki/Discarded-Ideas) 
+To reach the water under kilometers of ice we need robots to somehow get trough it. Since standart methods for drilling in ice are not possible on europa we need to come up with a different solution. For example the deepest hole drilled on earth is 12,26 Kilometer deep. So drilling 30km is unprecedented. Since we don't know better methods that would work (see [discard Ideas](https://github.com/jaerman/evolving-robot-explorers/wiki/Discarded-Ideas)) we plan to evolve robota which can solve this problem. The robot should then act autonomously.
 
-The **problem** we have to consider is how to reach the water. It might be under a crust of ice which could be thick up to several hunderts of kilometers. We have to decide how much morphology and behaviour will be predefined and how much can be changed by the robot. Therefore we decided to **simplify the problem** first and simulate it using Webots. Starting with a few building blocks, the robot should evolve on a landscape with ice. The cost function could be to get as deep as possible and to check whether there is water (as a reward).
-
-
-
-To accomplish the mission of finding water in differenten environments we need robots which can adapt to the environment on the exoplanet. Since little is known about the environment of the relevant exoplanets it's considered impossible to design a robot which can do the task. So we suggest co-evolving robots in three stages. The robot is autonomous.
+We suggest co-evolving the robots in three stages. 
 
 ### First stage - Simulation:
 Evolving of morphology that can move and drill to sub surface oceans. Simulating earth-like environments instead of exoplanets or moons, refinement should be in stage 3. But maybe account for diffent gravities
@@ -32,9 +28,10 @@ Evolving of morphology that can move and drill to sub surface oceans. Simulating
 * Input from the real robot can influence the next simulation
 
 ### Third stage:
-* The completly working robot is send to an exoplanet
+* The completly autonomously working robot is send to an exoplanet
 * Robot should adjust for the difference between earth and the exoplanet
 * mainly evolve the controller in this stage
 
-
-The system which will be build should consist a **basis station** to enable the evaluation of samples gathered during the expedition. 
+## Remarks
+- a system should exist which can get data from the robots and send it to earth for analysis (or pre analyse data itself to influence robots)
+- The robot is equiped with the necessary sensors to detect and analyse its environment
