@@ -18,7 +18,7 @@ Downside: The ice crust could be quite thick, so this might not be possible at a
 ### Project MATRYOSHKA
 Plan: To build an robot which learns to adapt to the underwater environment. This robot is equipped with heated spinning drills on both sides of the robot. Furthermore, the system should consist of four parts: a satellite, a landing module, a diver and a driller. The diver would be packed into the driller and released as soon the ocean is found. Probes which were gathered from the diver would be brought back by inserting the diver back again into the driller and let it go back to the surface again. For communications, it was planned to use sound waves. 
 
-Downside: The drillers which are already on the market will probably not work for such a thick ice crust and the focus on evolvement had to be clarified, but several aspects were reused for the plans described in the other sections
+Downside: The drillers which are already on the market will probably not work for a thick ice crust and the focus on evolvement had to be clarified, but several aspects were reused for the plans described in the other sections
 
 
 
