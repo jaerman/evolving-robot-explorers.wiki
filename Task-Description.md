@@ -6,8 +6,8 @@ To discover **extra-terrestrial life** on a celestial body in the solar system.
 
 Finding ET life is a vague task. To tackle this problem we need to divide it in sub-problems and find the ground rules and restrictions in order to accomplish them.
 - We reduce the problem of finding ET life to the problem of finding water and checking for life inside the water
-- Europa high probability of containing water
-- Water not on surface -> assumed to be beneath thick crust of ice
+- Europa has a high probability of containing water and is relativly close to the earth. So we focus on finding water on Europa first
+- On Europa (and other celestial bodies) the Water is not on the surface -> assumed to be beneath thick crust of ice
 - Thickness estimates to be 100m < T < 30km
 - Europa distance = 390mio km = 16 light minutes -> no direct remote control / no human mission
 --> autonomous robots
