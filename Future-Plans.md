@@ -19,6 +19,7 @@ Future Plans: Robert
 2. Simulation in Webots:  
 After further familiarisation with the tool we should start with a very basic simulation and then change it incrementally to make the task harder and as close as possible to the real challenge.
 We have to simulate the environment and start with a basic breakable surface to simulate the drilling. As for the robot/s we have yet to decide on which approach to chose and look into how we can simulate it.
+The simulation will be added as soon as possible.
 
 3. ... 
 
