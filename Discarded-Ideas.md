@@ -20,6 +20,9 @@ Plan: To build an robot which learns to adapt to the underwater environment. Thi
 
 Downside: The drillers which are already on the market will probably not work for a thick ice crust and the focus on evolvement had to be clarified, but several aspects were reused for the plans described in the other sections
 
+### Melting 
+Plan: To melt the ice crust to get down to the ocean 
 
+Downside: The conditions on Europa (and probably other moons etc.) will prevent that this approach works, as the ice crust is very thick and very cold  
 
 
