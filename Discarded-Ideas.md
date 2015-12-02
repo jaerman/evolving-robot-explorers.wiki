@@ -1,9 +1,13 @@
-Ideas which were brought up but discarded
+This page contains all ideas which were brought up, but discarded. 
 
-### Steer an asteroid into dwarf planet (e.g. Europa) to crack through the ice crust
-Downside: destroys possible life on exoplanets
+### Asteroid 
+Plan: An asteroid could be steered into a dwarf planet, i.e. Europa, to crack through the ice crust. 
 
-### Get trough icecrust via controlled nuclear explosions
+Downside: This approach would destroy possible ET life
+
+### Nuclear explosions
+Plan: To 
+Get trough icecrust via controlled nuclear explosions
 Downside: could destroy life 
 
 ### Build a robot which is as thick as the ice crust
