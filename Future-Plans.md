@@ -3,7 +3,7 @@
 _ignore this part_:Task description: Benjamin
 Current Progress: Jan 
 Discarded Ideas: Tanja 
-Future Plans: Robert 
+Future Plans: Robert, 3. and 4. are part of a joke
 
 
 **Next steps:**
@@ -16,9 +16,9 @@ Future Plans: Robert
 
    -_something in the middle_(not discussed yet):Another approach is to predefine the tools needed for the mission and  evolve the robot/s (too similar to predefining?).
 
-2. Simulation in Webots:  
+2. Simulation in Webots(or other appropriate tools):  
 After further familiarisation with the tool we should start with a very basic simulation and then change it incrementally to make the task harder and as close as possible to the real challenge.
-We have to simulate the environment and start with a basic breakable surface to simulate the drilling. As for the robot/s we have yet to decide on which approach to chose and look into how we can simulate it.
+We have to simulate the environment and start with a basic breakable surface to simulate the drilling. As for the robot/s we have yet to decide on which approach to choose and look into how we can simulate it.
 The simulation will be added as soon as possible.
 
 3. ... 
