@@ -1,9 +1,6 @@
 # What we gonna do in the next few weeks.
 
-_ignore this part:Task description: Benjamin
-Current Progress: Jan 
-Discarded Ideas: Tanja 
-Future Plans: Robert, 3. and 4. are part of a joke_
+_3. and 4. are part of a joke, pls ignore_
 
 
 **Next steps:**
