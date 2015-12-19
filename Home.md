@@ -9,3 +9,5 @@
 ### 4. [Discarded Ideas](https://github.com/jaerman/evolving-robot-explorers/wiki/Discarded-Ideas)
 
 ### 5. [Literature Foundation/ Background Knowledge](https://github.com/jaerman/evolving-robot-explorers/wiki/Literature-Foundation---Background-Knowledge)
+
+### 6. [Simulators](https://github.com/jaerman/evolving-robot-explorers/wiki/Simulators)
