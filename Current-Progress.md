@@ -1,3 +1,12 @@
+### Week 5: 12/12 - 18/12
+- Decision to simulate the (evolvement of the) drilling in Webots and presentation of different possibilities to create the ice crust in Webots  
+- Presentation of the groups and deliverables for the future steps 
+
+
+### Week 4: 05/12 - 11/12
+- Discussion of possible simulation environments
+- Decision to structure the future plans and to create groups 
+
 ### Week 3: 11/27 - 12/04
 - Introduction to simulation environment and testing of setups.
 - Repository setup
