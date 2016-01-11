@@ -11,3 +11,5 @@
 ### 5. [Literature Foundation/ Background Knowledge](https://github.com/jaerman/evolving-robot-explorers/wiki/Literature-Foundation---Background-Knowledge)
 
 ### 6. [Simulators](https://github.com/jaerman/evolving-robot-explorers/wiki/Simulators)
+
+### 7. [Software-Design-Concept](https://github.com/jaerman/evolving-robot-explorers/wiki/Software-Design-Concept)
