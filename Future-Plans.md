@@ -11,7 +11,7 @@ _3. and 4. are part of a joke, pls ignore_
 
    -_pro pre-defining_: Evolving from scratch could take some time and many failed attempts. Since we know some of the problems to solve we could get a headstart by pre-defining some traits, maybe skip some generations(especially the less usefull ones) and still be flexible enough to adapt to unforseeable situations.
 
-   -_something in the middle_(not discussed yet):Another approach is to predefine the tools needed for the mission and  evolve the robot/s (too similar to predefining?).
+   -_something in the middle_: Another approach is to predefine the tools needed for the mission and  evolve the robot/s.
 
 2. Simulation in Webots(or other appropriate tools):  
 After further familiarisation with the tool we should start with a very basic simulation and then change it incrementally to make the task harder and as close as possible to the real challenge.
