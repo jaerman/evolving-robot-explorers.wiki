@@ -35,7 +35,7 @@ We assume to get enough power from an [Radioisotype Thermoelectric Generator (RT
 
 The *Driller Robot* is a tube formed robot thats main goal is to drill hundreds of meters through the ice crust in order to find liquid water.
 
-![Driller](Driller.png)
+![Driller](https://raw.githubusercontent.com/jaerman/evolving-robot-explorers/master/material/Driller.png)
 
 Because of a cable connection to the surface, the *Driller* can be pulled up and stored on the *Surface Robot* again or it is reconfigured with a different hardware stack and send down again.
 
@@ -49,7 +49,7 @@ The *Driller Robot* has a tube formed body. While its ends are heatable drills, 
 
 The drills on both ends are heatable. This ensures a combination of drilling and melting through the ice.
 
-![Drill](Drill.jpg)
+![Drill](https://raw.githubusercontent.com/jaerman/evolving-robot-explorers/master/material/Drill.jpg)
 
 #### Ice hooks
 
