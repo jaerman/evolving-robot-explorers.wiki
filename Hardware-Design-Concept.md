@@ -1,0 +1,95 @@
+# Hardware Concept
+
+The system has four components:
+- **Satellite**
+- **Surface Robot**
+- **Driller Robot**
+- **Diver Robot**
+
+# Satellite
+
+The Satellite is used for communication with earth and surface robot, navigation and gathering more accurate information about the surface of the moon.
+
+Our project assumes that a satellite already orbits the target. This can give us more information about chances of life on the moon or on where to land our robot mission best.
+
+The satellite could be from the [JUICE program from ESA](http://sci.esa.int/juice/50069-spacecraft/).
+
+# Surface Robot
+Power supply, set of tools, probe analysis, communication with earth/satellite, moves over surface, take photos, take probes, carries Driller
+
+## Power Supply
+
+We assume to get enough power from an [Radioisotype Thermoelectric Generator (RTG)](https://web.archive.org/web/20121031104143/http://bellona.no:80/bellona.org/english_import_area/international/russia/navy/northern_fleet/incidents/37598) and a solar panel.
+
+## Morphology
+
+`// TODO`
+
+## Movement
+
+`// TODO`
+
+## Tools
+
+# Driller Robot
+
+The *Driller Robot* is a tube formed robot thats main goal is to drill hundreds of meters through the ice crust in order to find liquid water.
+
+![Driller](Driller.png)
+
+Because of a cable connection to the surface, the *Driller* can be pulled up and stored on the *Surface Robot* again or it is reconfigured with a different hardware stack and send down again.
+
+## Morphology
+
+The *Driller Robot* has a tube formed body. While its ends are heatable drills, the middle parts of the tubes consists of hardware *slices* and can be stacked in different combinations and result in various body length.
+
+### Parts
+
+#### Heated Drills
+
+The drills on both ends are heatable. This ensures a combination of drilling and melting through the ice.
+
+![Drill](Drill.jpg)
+
+#### Ice hooks
+
+Ice hooks allow the *Driller* to maintain a fixed position in the tube and also to correct its vertical alignment.
+
+#### Probes Gather Tool
+
+Smaller drills to the side, that could loose material and suck it in to take is as a probe.
+
+#### Sensors
+
+- Acceleration
+- Gyroscope
+- Temperature
+- … (search for standard sensor set for current missions)
+
+## Connection to Surface Robot
+
+The connection to the *Surface Robot* is done through an *Inside Out Cable* and allows communication, power supply and pulling towards the surface. While the tunnel above the driller freezes again, this cable allows to let down even more cable, so the *Driller Robot* is able to move further down. Additionally because of this feature, the cable is stored on a cable roll _on the surface_ instead of in the *Driller*.
+
+## Power Supply
+
+The *Driller Robot* is connected to the surface robot via cable and can get power through this connection. If it is possible to fit an RTG inside, this can be used as well.
+
+# Diver Robot
+
+The *Diver* is a small submarine like robot, that autonomously dives in the ocean to search for life by taking probes, etc.
+
+## Morphology
+
+The diver robot has a rather fixed morphology as we assume to find a liquid in which we can navigate/dive like under earth conditions.
+
+`// TODO`
+
+## Tool set
+
+The diver needs to be able to communicate with the *Driller*, which could be provided by a sonar component.
+
+`// TODO`
+
+## Power Supply
+
+The diver could potentially hold rechargeable batteries and recharge by connecting to the *Driller*. If it is possible to fit an RTG inside, this can be used as well.
