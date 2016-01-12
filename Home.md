@@ -14,4 +14,4 @@
 
 ### 7. [Software-Design-Concept](https://github.com/jaerman/evolving-robot-explorers/wiki/Software-Design-Concept)
 
-### 7. [Hardware-Design-Concept](https://github.com/jaerman/evolving-robot-explorers/wiki/Hardware-Design-Concept)
+### 8. [Hardware-Design-Concept](https://github.com/jaerman/evolving-robot-explorers/wiki/Hardware-Design-Concept)
