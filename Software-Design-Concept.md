@@ -9,6 +9,14 @@ The Hardware Concept section already states that an existing satellite can be us
 
 
 ##Driller Robot
+The driller robot is able to change its morphology. Therefore a (Recurrent) Neural Network is used to enable its adjustment to the environment. The Neural Network will be pre-trained on earth to shorten the runtime of the project in space and to ensure that the Neural Network will work correctly. As soon as the robot arrived on the moon or exoplanet, the Neural Network will adjust itself further based on the found conditions. 
+The fitness function of the robot is to drill as deep as possible into the ice crust. The maximum reward is given when the robot finds a huge amount of water/the ocean under the ice crust.  
+
+As the robot can reconfigure itself when needed, a morphology change must be triggered by the software. This is done when the robot in its current configuration gets stuck and is not able to reach its goal, meaning to get deeper into the ice crust until water is reached. The reconfiguration of the robot can follow different criteria, i.e. the robot could measure first how much resistance exists when he gets stuck and tries to drill and based on this value it can choose new drills. 
+ 
+This can be compared to the ontogenetic and phylogenetic perspectives of learning presented in the fourth ShanghAI lecture by Verena Hafner. The ontogenetic level is the neural network which lets the robot learn skills during its lifetime. The phylogenetic level is the change of the morphology which is a change of the generation of the robot and can be compared to the evolution of the human. 
+
+The driller robot can as well gather probes while drilling into the ice crust. This is a standard task which does not need learning and therewith it can be implemented as a standard routine.
 
 
 ##Diver Robot
@@ -19,18 +27,8 @@ The software for the robot has to implement the following functions:
 * communication with the Driller, s.t. it can find back to the driller
 * navigation under water, s.t. it knows which parts it has already explored. This can be done, i.e., relative to the driller position
 * gathering of probes, this means that it can use one of its tools to get probes i.e. by pulling water 
-* testing of probes, s.t. it knows what kind of probes it already has found 
+* testing of probes, s.t. it knows what kind of probes it already has found, this is only a basic pre-test as further testing is done using the surface robot 
 
 The software includes therewith a set of probes which are hoped to be found. Having found all of those probes (--> testing of probes) or having explored the ocean and gathered probes from different parts of it (--> navigation under water), the driller could swim back to the driver robot and being pulled up back to the surface again. 
 
 
-#  Software Design Concept - First Ideas
-Usage of an Recurrent Neural Network (RNN) to enable the robot to adjust to its environment. The RNN is pre-trained on earth and will adjust further on the exoplanet or moon. 
-
-## fitness function(s):
-- get deeper (into the ice) until extensive amount of water is reached
-
-## connection to hardware: 
-- when the robot gets stuck with its current morphology and has not reached ice, it could  be an option to trigger a morphology change --> like in a lifetime of a human, certain skills are learned during lifetime but some features changed from generation to generation 
--model
--descriptions 
