@@ -1,5 +1,5 @@
 #Software Concept
-The software as the robot has to be tightly intertwined with the hardware of the robot. As mentioned in the section Hardware Concept, there exist four components of the hardware: satellite, surface robot, driller robot and diver robot. All these components need suitable software. 
+The software of the robot has to be tightly intertwined with the hardware of the robot. As mentioned in the section Hardware Concept, there exist four components of the hardware: satellite, surface robot, driller robot and diver robot. All these components need suitable software. 
 
 ##Satellite 
 The Hardware Concept section already states that an existing satellite can be used, i.e. from the JUICE program. As the task of the satellite are common ones, it assumed at this point that no extra software has to be developed for this part of the hardware and already existing resources can be used. If needed, minor adjustments can be made to the software. 
