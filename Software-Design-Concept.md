@@ -27,7 +27,8 @@ The software for the robot has to implement the following functions:
 * communication with the Driller, s.t. it can find back to the driller
 * navigation under water, s.t. it knows which parts it has already explored. This can be done, i.e., relative to the driller position
 * gathering of probes, this means that it can use one of its tools to get probes i.e. by pulling water 
-* testing of probes, s.t. it knows what kind of probes it already has found, this is only a basic pre-test as further testing is done using the surface robot 
+* testing of probes, s.t. it knows what kind of probes it already has found, this is only a basic pre-test as further testing is done using the surface robot
+* testing the water temperature, s.t. geothermal activity under water can be recognized  
 
 The software includes therewith a set of probes which are hoped to be found. Having found all of those probes (--> testing of probes) or having explored the ocean and gathered probes from different parts of it (--> navigation under water), the driller could swim back to the driver robot and being pulled up back to the surface again. 
 
