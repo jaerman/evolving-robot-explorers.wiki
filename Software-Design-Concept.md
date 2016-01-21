@@ -13,7 +13,7 @@ As the surface robot has the major task to build the basis for the driller robot
 * Taking photos
 * Taking probes from the surface 
 
-The surface robot can be seen as some kind of base station of the other robots and has only to fulfil tasks which are already will implemented. 
+The surface robot can be seen as some kind of base station of the other robots and has only to fulfil tasks which are already well implemented. 
 
 ##Driller Robot
 The driller robot is able to change its morphology. Therefore a (Recurrent) Neural Network is used to enable its adjustment to the environment. The Neural Network will be pre-trained on earth to shorten the runtime of the project in space and to ensure that the Neural Network will work correctly. On the flight to Europa, the Neural Network will be adjusted based on new, more precise data, s.t as soon as the robot arrived on the moon or exoplanet, the Neural Network only has to do minor adjustments based on the exact conditions. 
