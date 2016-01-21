@@ -82,19 +82,26 @@ The *Diver* is a small submarine like robot, that autonomously dives in the ocea
 
 The diver robot has a rather fixed morphology as we assume to find a liquid in which we can navigate/dive like under earth conditions.There are many possibilities to design and evolve the diver. Here are some ideas:
 
-1. The Submarine:
-We already build robots to explore our oceans and thus can use this expertise to design a suitable robot for the given task. The design has to be adjusted to the moons environment and depending on the size can be used as a mobile laboratory or even as a host of tinier robots.(insert picture)
+1. _The Submarine_:
+We already build robots to explore our oceans and thus can use this expertise to design a suitable robot for the given task. The design has to be adjusted to the moons environment and depending on the size can be used as a mobile laboratory or even as a host of tinier robots.
 
-2. The Snake : This design is inspired by multiple already existing robots. It usually consists of many conjoined repeating parts. Due to its design it can swim in water and slide on land(sliding could help explore connected water bubbles in the crust/the ocean floors if there are any) and every part can be detached/reattached in any order. Parts could be left for communication or to adjust the lenght of the robot and leave broken parts behind. A few broken parts don't impare the movement too much and can be draged along at the end(or pushed at the front) of the robot.
+2. _The Snake_ : This design is inspired by multiple already existing robots. It usually consists of many conjoined repeating parts. Due to its design it can swim in water and slide on land(sliding could help explore connected water bubbles in the crust/the ocean floors if there are any) and every part can be detached/reattached in any order. Parts could be left for communication or to adjust the lenght of the robot and leave broken parts behind. A few broken parts don't impare the movement too much and can be draged along at the end(or pushed at the front) of the robot.
 
-3. Artificial Evolution: Evolution takes a lot of time but it could be worth it. We could evolve robots to explore earth's oceans and then evolve them to adapt to europas environments. 
+3. _Artificial Evolution_: Evolution takes a lot of time but it could be worth it. We could evolve robots to explore earth's oceans and then further evolve them to adapt to europas environments. Or take a different approach and evolven them at their destination.
+
+(insert pictures)
 
 ## Tool set
 
-The diver needs to be able to communicate with the *Driller*, which could be provided by a sonar component.
+The diver needs to be able to "see" and to communicate with the *Driller*, which could be provided by a sonar component. It needs tools to take samples and possibly analyze them on the spot or bring them back to the *Driller*. Some kind of camera(maybe with a lightsource) could be interessting for us on earth. Other usefull sensors: 
 
-`// TODO`
+- odometry sensors, to estimate the robots position relative to the starting location
+- thermometer
+- lightsensors(maybe there is some kind of light under the crust...)
+- everything else we forgot...
 
 ## Power Supply
 
 The diver could potentially hold rechargeable batteries and recharge by connecting to the *Driller*. If it is possible to fit an RTG inside, this can be used as well.
+
+Scientists suspect the existance of warm water curents under the crust. These could provide energy in form of heat and motion(and be used as a cheap method of transportation)
