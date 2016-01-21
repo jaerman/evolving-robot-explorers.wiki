@@ -12,6 +12,7 @@ As the surface robot has the major task to build the basis for the driller robot
 * Communication with the satellite/earth
 * Taking photos
 * Taking probes from the surface 
+
 The surface robot can be seen as some kind of base station of the other robots and has only to fulfil tasks which are already will implemented. 
 
 ##Driller Robot
