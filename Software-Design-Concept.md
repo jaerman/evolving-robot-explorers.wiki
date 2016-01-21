@@ -6,12 +6,18 @@ The Hardware Concept section already states that an existing satellite can be us
 
 
 ##Surface Robot
-
+As the surface robot has the major task to build the basis for the driller robot, the software can be fixed and does not have to evolve. It has to accomplish the following tasks: 
+* Control of the morphology change of the driller robot
+* Analysis of the probes 
+* Communication with the satellite/earth
+* Taking photos
+* Taking probes from the surface 
 
 ##Driller Robot
-The driller robot is able to change its morphology. Therefore a (Recurrent) Neural Network is used to enable its adjustment to the environment. The Neural Network will be pre-trained on earth to shorten the runtime of the project in space and to ensure that the Neural Network will work correctly. As soon as the robot arrived on the moon or exoplanet, the Neural Network will adjust itself further based on the found conditions. 
+The driller robot is able to change its morphology. Therefore a (Recurrent) Neural Network is used to enable its adjustment to the environment. The Neural Network will be pre-trained on earth to shorten the runtime of the project in space and to ensure that the Neural Network will work correctly. On the flight to Europa, the Neural Network will be adjusted based on new, more precise data, s.t as soon as the robot arrived on the moon or exoplanet, the Neural Network only has to do minor adjustments based on the exact conditions. 
 The fitness function of the robot is to drill as deep as possible into the ice crust. The maximum reward is given when the robot finds a huge amount of water/the ocean under the ice crust.  
 
+Before starting to drill deeper into the ice crust, the current environment will be checked, i.e. if there is granite in the ice, and the suitable drilling module is installed. 
 As the robot can reconfigure itself when needed, a morphology change must be triggered by the software. This is done when the robot in its current configuration gets stuck and is not able to reach its goal, meaning to get deeper into the ice crust until water is reached. The reconfiguration of the robot can follow different criteria, i.e. the robot could measure first how much resistance exists when he gets stuck and tries to drill and based on this value it can choose new drills. For the decision different sensors included in the robot can be used. 
  
 This can be compared to the ontogenetic and phylogenetic perspectives of learning presented in the fourth ShanghAI lecture by Verena Hafner. The ontogenetic level is the neural network which lets the robot learn skills during its lifetime. The phylogenetic level is the change of the morphology which is a change of the generation of the robot and can be compared to the evolution of the human. 
