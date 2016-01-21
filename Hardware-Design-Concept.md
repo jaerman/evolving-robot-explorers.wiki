@@ -80,9 +80,14 @@ The *Diver* is a small submarine like robot, that autonomously dives in the ocea
 
 ## Morphology
 
-The diver robot has a rather fixed morphology as we assume to find a liquid in which we can navigate/dive like under earth conditions.
+The diver robot has a rather fixed morphology as we assume to find a liquid in which we can navigate/dive like under earth conditions.There are many possibilities to design and evolve the diver. Here are some ideas:
 
-`// TODO`
+1. The Submarine:
+We already build robots to explore our oceans and thus can use this expertise to design a suitable robot for the given task. The design has to be adjusted to the moons environment and depending on the size can be used as a mobile laboratory or even as a host of tinier robots.(insert picture)
+
+2. The Snake : This design is inspired by multiple already existing robots. It usually consists of many conjoined repeating parts. Due to its design it can swim in water and slide on land(sliding could help explore connected water bubbles in the crust/the ocean floors if there are any) and every part can be detached/reattached in any order. Parts could be left for communication or to adjust the lenght of the robot and leave broken parts behind. A few broken parts don't impare the movement too much and can be draged along at the end(or pushed at the front) of the robot.
+
+3. Artificial Evolution: Evolution takes a lot of time but it could be worth it. We could evolve robots to explore earth's oceans and then evolve them to adapt to europas environments. 
 
 ## Tool set
 
