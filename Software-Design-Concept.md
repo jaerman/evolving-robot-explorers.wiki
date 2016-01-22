@@ -6,7 +6,7 @@ The Hardware Concept section already states that an existing satellite can be us
 
 
 ##Surface Robot
-As the surface robot has the major task to build the basis for the driller robot, the software can be fixed and does not have to evolve. It has to accomplish the following tasks: 
+As the surface robot has the major task to be the basis for the driller robot, the software can be fixed and does not have to evolve. It has to accomplish the following tasks: 
 * Control of the morphology change of the driller robot
 * Analysis of the samples 
 * Communication with the satellite/earth
