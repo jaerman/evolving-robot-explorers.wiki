@@ -15,7 +15,7 @@ Our project assumes that a satellite already orbits the target. This can give us
 The satellite could be from the [JUICE program from ESA](http://sci.esa.int/juice/50069-spacecraft/).
 
 # Surface Robot
-Power supply, set of tools, probe analysis, communication with earth/satellite, moves over surface, take photos, take probes, carries Driller
+Power supply, set of tools, probe (samples?!?) analysis, communication with earth/satellite, moves over surface, take photos, take probes (samples?!?), carries Driller
 
 ## Power Supply
 
