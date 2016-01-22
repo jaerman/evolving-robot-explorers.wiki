@@ -8,10 +8,10 @@ The Hardware Concept section already states that an existing satellite can be us
 ##Surface Robot
 As the surface robot has the major task to build the basis for the driller robot, the software can be fixed and does not have to evolve. It has to accomplish the following tasks: 
 * Control of the morphology change of the driller robot
-* Analysis of the probes 
+* Analysis of the samples 
 * Communication with the satellite/earth
 * Taking photos
-* Taking probes from the surface 
+* Taking samples from the surface 
 
 The surface robot can be seen as some kind of base station of the other robots and has only to fulfil tasks which are already well implemented. 
 
@@ -24,7 +24,7 @@ As the robot can reconfigure itself when needed, a morphology change must be tri
  
 This can be compared to the ontogenetic and phylogenetic perspectives of learning presented in the fourth ShanghAI lecture by Verena Hafner. The ontogenetic level is the neural network which lets the robot learn skills during its lifetime. The phylogenetic level is the change of the morphology which is a change of the generation of the robot and can be compared to the evolution of the human. 
 
-The driller robot can as well gather probes while drilling into the ice crust. This is a standard task which does not need learning and therewith it can be implemented as a standard routine. The decision when to gather probes could either made on a time basis or when deviations from the standard conditions are encountered, like temperature changes. 
+The driller robot can as well gather samples while drilling into the ice crust. This is a standard task which does not need learning and therewith it can be implemented as a standard routine. The decision when to gather samples could either made on a time basis or when deviations from the standard conditions are encountered, like temperature changes. 
 
 
 ##Diver Robot
@@ -34,11 +34,11 @@ Common for the software for the robot is, that the following tasks have to be fu
 * swimming, s.t. the robot can swim in the ocean to fulfil its task
 * communication with the Driller, s.t. it can find back to the driller
 * navigation under water, s.t. it knows which parts it has already explored. This can be done, i.e., relative to the driller position
-* gathering of probes, this means that it can use one of its tools to get probes i.e. by pulling water 
-* testing of probes, s.t. it knows what kind of probes it already has found, this is only a basic pre-test as further testing is done using the surface robot
+* gathering of samples, this means that it can use one of its tools to get sample i.e. by pulling water 
+* testing of samples, s.t. it knows what kind of samples it already has found, this is only a basic pre-test as further testing is done using the surface robot
 * testing the water temperature, s.t. geothermal activity under water can be recognized  
 
-The software includes therewith a set of probes which are hoped to be found. Having found all of those probes (--> testing of probes) or having explored the ocean and gathered probes from different parts of it (--> navigation under water), the driller could swim back to the driver robot and being pulled up back to the surface again. 
+The software includes therewith a set of samples which are hoped to be found. Having found all of those samples (--> testing of samples) or having explored the ocean and gathered samples from different parts of it (--> navigation under water), the driller could swim back to the driver robot and being pulled up back to the surface again. 
 
 As we expect earth-like conditions in the ocean on Europa, at least the software of the fixed morphology could be fixed as well. In the case that we use the changeable morphology, it has to be further clarified if a fixed behavior is implemented regarding its parts or a strategy should be evolved. For Artificial Evolution it is necessary to evolve the controller and the hardware, to design for emergence. This could be quite hard in this case as we have to fulfil a lot of specific tasks and we have to consider controller, hardware and environment to create them.  
 
