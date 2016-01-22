@@ -28,9 +28,9 @@ The driller robot can as well gather probes while drilling into the ice crust. T
 
 
 ##Diver Robot
-As the diver robot has a fixed morphology and the conditions are considered being similar as on earth, there is no evolution necessary. This means not only the morphology but as well the software is kept fixed. 
+The diver could consist of a fixed morphology (see The Submarine), a changeable morphology (the Snake) or it could have an morphology created by Artificial Evolution. Based on this, the software could either be kept fixed or being evolved as well. 
 
-The software for the robot has to implement the following functions: 
+Common for the software for the robot is, that the following tasks have to be fulfilled with the system in the end: 
 * swimming, s.t. the robot can swim in the ocean to fulfil its task
 * communication with the Driller, s.t. it can find back to the driller
 * navigation under water, s.t. it knows which parts it has already explored. This can be done, i.e., relative to the driller position
@@ -40,4 +40,5 @@ The software for the robot has to implement the following functions:
 
 The software includes therewith a set of probes which are hoped to be found. Having found all of those probes (--> testing of probes) or having explored the ocean and gathered probes from different parts of it (--> navigation under water), the driller could swim back to the driver robot and being pulled up back to the surface again. 
 
+As we expect earth-like conditions in the ocean on Europa, at least the software of the fixed morphology could be fixed as well. In the case that we use the changeable morphology, it has to be further clarified if a fixed behavior is implemented regarding its parts or a strategy should be evolved. For Artificial Evolution it is necessary to evolve the controller and the hardware, to design for emergence. This could be quite hard in this case as we have to fulfil a lot of specific tasks and we have to consider controller, hardware and environment to create them.  
 
